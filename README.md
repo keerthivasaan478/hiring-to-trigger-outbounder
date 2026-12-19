@@ -1,4 +1,4 @@
-# Hiring-to-Trigger Outbounder (EXA-003)
+# signal-based outbound (EXA-003)
 
 **Public Grok / Agent Skill** for turning job postings into paused, offer-mapped outbound campaigns.
 
